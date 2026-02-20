@@ -1,6 +1,6 @@
 ---
 title: PVE 安装 OpenWRT 虚拟机
-comments: true
+comments: false
 date: 2026-01-09 21:01:07
 tags:
 ---
