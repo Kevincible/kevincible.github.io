@@ -41,11 +41,11 @@ wsl.exe --install Debian
 
 安装完成后完成设置即可通过 `wsl.exe` 启动 wsl2 的实例，或者我们可以设置 Windows Terminal 的默认 profile 来让 wsl2 替换掉默认的 Powershell
 
-<img src="windows-terminal.png" width=66% style="margin-bottom: 10px;">
+<img src="windows-terminal.png" width=66% style="margin-bottom: 10px;margin-top: 10px;">
 
-> https://docs.microsoft.com/en-us/windows/wsl/install
+*https://docs.microsoft.com/en-us/windows/wsl/install*
 
-> https://docs.microsoft.com/en-us/windows/wsl/basic-commands
+*https://docs.microsoft.com/en-us/windows/wsl/basic-commands*
 
 
 ### cuda
@@ -86,6 +86,6 @@ sudo apt-get install -y nvidia-docker2
 docker run --rm --runtime=nvidia --gpus all ubuntu nvidia-smi
 ```
 
-<img src="nvidia-smi.png" width=66% style="margin-bottom: 10px;">
+<img src="nvidia-smi.png" width=66% style="margin-bottom: 10px;margin-top: 10px;">
 
 至此我们就完成了所有的配置，可以像原生 Linux 一样调用熟悉的 pytorch、cuda 来运行推理模型了
